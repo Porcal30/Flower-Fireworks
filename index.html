@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160b1c">
+    <meta name="description" content="A romantic night garden, a bouquet in bloom, and a sky full of wishes for Marikris Fuentes.">
+    <title>For Marikris Fuentes — You're My Beautiful Flower</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dreamscape" aria-hidden="true">
+        <div class="aurora"></div>
+        <div class="light-rays"></div>
+        <div class="horizon-glow"></div>
+        <div class="bokeh bokeh-one"></div>
+        <div class="bokeh bokeh-two"></div>
+        <div class="bokeh bokeh-three"></div>
+        <div class="bokeh bokeh-four"></div>
+        <div class="starfield"></div>
+        <div class="floating-petals" id="floating-petals"></div>
+    </div>
+
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+
+    <main class="experience">
+        <header class="greeting">
+            <p class="eyebrow"><span></span>A LITTLE LOVE, JUST FOR YOU<span></span></p>
+            <h1>You're My <em>Beautiful Flower</em></h1>
+            <div class="title-ornament" aria-hidden="true"><span></span>✧<span></span></div>
+            <p class="dedication-name">MARIKRIS FUENTES</p>
+        </header>
+
+        <section class="flower-scene" aria-label="A lovingly gathered bouquet of pink roses, tulips, peonies, and delicate white blossoms">
+            <div class="flower-halo" aria-hidden="true"></div>
+            <div class="bouquet" id="bouquet">
+                <svg class="bouquet-art" viewBox="0 0 560 610" role="img" aria-labelledby="bouquet-title bouquet-description">
+                    <title id="bouquet-title">A bouquet for Marikris</title>
+                    <desc id="bouquet-description">Pink roses and peonies, soft pink tulips, tiny white flowers, baby's breath, leaves, and a satin bow.</desc>
+                    <defs>
+                        <linearGradient id="rose-petal" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0" stop-color="#ffe2ed"/>
+                            <stop offset=".38" stop-color="#ffaccd"/>
+                            <stop offset=".76" stop-color="#ec699f"/>
+                            <stop offset="1" stop-color="#b83d76"/>
+                        </linearGradient>
+                        <linearGradient id="rose-shadow" x1="0" y1="0" x2=".8" y2="1">
+                            <stop stop-color="#f8a6c5"/>
+                            <stop offset=".52" stop-color="#dd6597"/>
+                            <stop offset="1" stop-color="#a73c70"/>
+                        </linearGradient>
+                        <linearGradient id="rose-light" x1="0" y1="0" x2="1" y2=".7">
+                            <stop stop-color="#fff0f3"/>
+                            <stop offset=".46" stop-color="#ffc4d8"/>
+                            <stop offset="1" stop-color="#ef83ac"/>
+                        </linearGradient>
+                        <linearGradient id="peony-petal" x1=".1" y1="0" x2=".9" y2="1">
+                            <stop stop-color="#fff0f4"/>
+                            <stop offset=".4" stop-color="#ffc1d7"/>
+                            <stop offset=".78" stop-color="#ed82aa"/>
+                            <stop offset="1" stop-color="#c95785"/>
+                        </linearGradient>
+                        <linearGradient id="tulip-petal" x1="0" y1="0" x2="1" y2=".9">
+                            <stop stop-color="#ffe1e9"/>
+                            <stop offset=".43" stop-color="#ffa9c3"/>
+                            <stop offset="1" stop-color="#d95587"/>
+                        </linearGradient>
+                        <linearGradient id="leaf-gradient" x1=".2" y1="0" x2=".8" y2="1">
+                            <stop stop-color="#c0d99c"/>
+                            <stop offset=".38" stop-color="#759d68"/>
+                            <stop offset="1" stop-color="#355a45"/>
+                        </linearGradient>
+                        <linearGradient id="stem-gradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop stop-color="#375944"/>
+                            <stop offset=".42" stop-color="#aac485"/>
+                            <stop offset=".63" stop-color="#64895d"/>
+                            <stop offset="1" stop-color="#31513e"/>
+                        </linearGradient>
+                        <linearGradient id="ribbon-gradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop stop-color="#ffe0e8"/>
+                            <stop offset=".23" stop-color="#f29ab8"/>
+                            <stop offset=".5" stop-color="#d65d88"/>
+                            <stop offset=".72" stop-color="#f4a8c0"/>
+                            <stop offset="1" stop-color="#bc4c78"/>
+                        </linearGradient>
+                        <radialGradient id="golden-heart">
+                            <stop stop-color="#fff9dc"/>
+                            <stop offset=".42" stop-color="#f7d58d"/>
+                            <stop offset="1" stop-color="#bd773f"/>
+                        </radialGradient>
+                        <filter id="flower-glow" x="-.4" y="-.4" width="1.8" height="1.8">
+                            <feGaussianBlur stdDeviation="3" result="blur"/>
+                            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                        </filter>
+                        <symbol id="rose" viewBox="0 0 140 140">
+                            <path d="M70 130C51 119 23 105 13 79 4 54 19 29 42 21c7-17 31-23 47-11 24-3 43 15 39 38 15 18 5 43-10 53-11 13-27 21-48 29Z" fill="url(#rose-shadow)" stroke="#ffd9e7" stroke-opacity=".62" stroke-width="2"/>
+                            <path d="M70 121C48 108 28 91 25 68 23 48 41 34 57 39c7-18 29-19 39-5 18-7 32 10 24 26 12 16 1 36-14 40-9 12-22 18-36 21Z" fill="url(#rose-light)" stroke="#fff0f4" stroke-opacity=".7" stroke-width="1.8"/>
+                            <path d="M70 112C53 102 39 86 41 67c1-14 15-24 27-16 9-15 26-11 31 1 15-3 22 11 14 22 7 12-2 26-15 27-7 9-17 13-28 11Z" fill="url(#rose-petal)" stroke="#ffd9e7" stroke-opacity=".7" stroke-width="1.6"/>
+                            <path d="M70 102C58 94 52 83 55 71c3-10 14-14 21-7 6-10 18-7 20 2 10 0 14 10 8 17 2 9-6 15-14 13-6 6-13 9-20 6Z" fill="url(#rose-shadow)" stroke="#ffe0e9" stroke-opacity=".7" stroke-width="1.5"/>
+                            <path d="M71 88c-9-5-12-13-7-19 4-5 11-4 14 1 4-5 12-3 13 3 6 2 7 8 2 12-5 6-14 7-22 3Z" fill="url(#rose-light)" stroke="#fff0f4" stroke-width="1.5"/>
+                            <path d="M69 79c-5-4-3-10 2-11 4-1 6 3 9 2 4-1 7 3 4 6-3 5-10 7-15 3Z" fill="#d95e90" stroke="#ffe2eb" stroke-width="1.5"/>
+                            <path d="M41 39c7-6 15-6 21-3M91 31c8 2 13 8 15 14M29 70c2 9 7 15 14 20M96 105c8-3 13-8 17-15" fill="none" stroke="#fff7f8" stroke-opacity=".64" stroke-width="2" stroke-linecap="round"/>
+                        </symbol>
+                        <symbol id="peony" viewBox="0 0 160 150">
+                            <path d="M80 139C56 131 26 118 16 92-1 63 17 37 41 34 48 12 68 6 84 19c18-17 43-6 46 15 23 12 25 39 8 55-2 25-28 43-58 50Z" fill="url(#rose-shadow)" stroke="#ffe1eb" stroke-opacity=".63" stroke-width="2"/>
+                            <path d="M80 127C54 121 34 105 31 82 25 62 45 45 61 53c7-21 27-24 39-11 20-9 36 11 27 28 17 15 7 37-9 42-8 11-22 17-38 15Z" fill="url(#peony-petal)" stroke="#fff0f5" stroke-opacity=".77" stroke-width="2"/>
+                            <path d="M79 115C57 112 44 95 48 77c1-17 17-24 29-14 11-17 30-12 33 2 16-2 24 14 15 25 8 12-2 27-17 26-8 10-18 12-29 9Z" fill="url(#rose-light)" stroke="#ffdce8" stroke-width="1.8"/>
+                            <path d="M79 103C63 100 59 86 66 76c7-9 16-5 19 1 8-11 21-5 20 4 10 4 8 14 0 18-7 8-17 9-26 4Z" fill="url(#peony-petal)" stroke="#fff0f5" stroke-width="1.6"/>
+                            <path d="M74 63c-7-8-4-17 3-19 6-1 10 3 11 8 8-7 16-2 15 5 7 5 3 13-4 14-9 4-19 1-25-8Z" fill="#f1a0bd" stroke="#fff0f5" stroke-width="1.6"/>
+                            <path d="M45 47c5-5 10-6 16-5M110 42c6 4 9 9 10 15M35 83c2 7 6 12 12 16M109 109c6-2 11-7 13-12" fill="none" stroke="#fff8f8" stroke-opacity=".67" stroke-width="2" stroke-linecap="round"/>
+                        </symbol>
+                        <symbol id="tulip" viewBox="0 0 120 150">
+                            <path d="M60 126C43 116 22 96 24 66c1-17 6-31 13-43 5 16 13 24 23 28 8-5 16-14 22-28 11 19 17 38 15 60-2 21-16 36-37 43Z" fill="url(#tulip-petal)" stroke="#ffe6ec" stroke-opacity=".85" stroke-width="2"/>
+                            <path d="M39 28c10 9 15 18 20 29 4-13 11-23 23-34-4 22-3 44-3 66-1 16-8 28-19 39-12-11-18-26-18-43-2-22-5-39-3-57Z" fill="#ffb5c9" fill-opacity=".72" stroke="#fff0f3" stroke-opacity=".72" stroke-width="1.5"/>
+                            <path d="M60 55c0 25 0 47 0 72M44 47c5 17 10 27 16 37M77 46c-7 15-12 25-17 38" fill="none" stroke="#fff2f4" stroke-opacity=".62" stroke-width="1.7" stroke-linecap="round"/>
+                        </symbol>
+                        <symbol id="tiny-flower" viewBox="0 0 32 32">
+                            <path d="M16 15C8 14 8 7 12 6c3-1 4 3 4 7 0-7 5-10 8-7 3 4-2 8-8 9 7-2 12 2 10 6-2 4-7 2-10-4 3 7 0 12-4 11-4-1-3-7 1-11-5 6-11 5-12 1-1-4 5-7 12-3Z" fill="#fff3ef" stroke="#ffe1dc" stroke-width=".8"/>
+                            <circle cx="16" cy="16" r="2.6" fill="url(#golden-heart)"/>
+                        </symbol>
+                    </defs>
+
+                    <g class="bouquet-stems" fill="none" stroke="url(#stem-gradient)" stroke-linecap="round">
+                        <path d="M278 540C263 431 184 332 130 188" stroke-width="8"/>
+                        <path d="M281 542C278 425 275 289 281 142" stroke-width="9"/>
+                        <path d="M284 540C312 435 374 332 418 215" stroke-width="8"/>
+                        <path d="M279 535C251 434 218 370 196 321" stroke-width="7"/>
+                        <path d="M285 538C311 447 331 376 347 337" stroke-width="7"/>
+                        <path d="M270 514C214 430 131 382 92 299" stroke-width="6"/>
+                        <path d="M290 517C353 435 421 385 461 319" stroke-width="6"/>
+                    </g>
+                    <g class="bouquet-leaves">
+                        <path d="M215 424c-66-5-105-39-119-91 53 5 99 32 119 91Z" fill="url(#leaf-gradient)" stroke="#c4d6a5" stroke-opacity=".72" stroke-width="2"/>
+                        <path d="M216 423c-38-33-76-59-120-90M333 414c54-21 89-58 99-111-49 14-82 48-99 111Z" fill="url(#leaf-gradient)" stroke="#c4d6a5" stroke-opacity=".72" stroke-width="2"/>
+                        <path d="M333 414c31-41 64-77 99-111M240 373c-54 8-89-12-111-53 45-6 83 10 111 53ZM321 367c42 2 74-20 91-58-39-1-70 18-91 58ZM264 470c-42-9-68-30-79-65 38 7 63 27 79 65ZM305 467c33-16 57-43 66-79-34 13-56 39-66 79Z" fill="url(#leaf-gradient)" stroke="#b9d09b" stroke-opacity=".7" stroke-width="1.7"/>
+                        <path d="M96 333c43 26 79 55 119 90M321 367c29-20 59-39 91-58M129 320c42 16 77 33 111 53M305 467c21-26 43-52 66-79" fill="none" stroke="#d4e4b7" stroke-opacity=".66" stroke-width="1.6"/>
+                    </g>
+                    <g class="baby-breath" fill="none" stroke="#bdd49b" stroke-width="2" stroke-linecap="round">
+                        <path d="M270 408C228 345 196 298 168 250M290 407c42-62 75-106 103-155M273 396c-1-80-9-147-16-202M292 400c28-42 38-79 45-124"/>
+                    </g>
+                    <g class="baby-breath-blossoms">
+                        <use href="#tiny-flower" x="145" y="233" width="29" height="29"/>
+                        <use href="#tiny-flower" x="174" y="258" width="26" height="26"/>
+                        <use href="#tiny-flower" x="188" y="280" width="24" height="24"/>
+                        <use href="#tiny-flower" x="351" y="224" width="29" height="29"/>
+                        <use href="#tiny-flower" x="377" y="246" width="26" height="26"/>
+                        <use href="#tiny-flower" x="363" y="278" width="24" height="24"/>
+                        <use href="#tiny-flower" x="247" y="177" width="27" height="27"/>
+                        <use href="#tiny-flower" x="259" y="210" width="24" height="24"/>
+                        <use href="#tiny-flower" x="317" y="279" width="24" height="24"/>
+                        <use href="#tiny-flower" x="130" y="281" width="24" height="24"/>
+                    </g>
+
+                    <g class="bouquet-flowers">
+                        <use href="#tulip" x="48" y="222" width="112" height="140" transform="rotate(-13 104 292)"/>
+                        <use href="#tulip" x="395" y="232" width="112" height="140" transform="rotate(13 451 302)"/>
+                        <use href="#rose" x="76" y="79" width="162" height="162" transform="rotate(-12 157 160)"/>
+                        <use href="#rose" x="201" y="24" width="166" height="166" transform="rotate(2 284 107)"/>
+                        <use href="#rose" x="338" y="92" width="157" height="157" transform="rotate(12 416 170)"/>
+                        <use href="#peony" x="116" y="207" width="181" height="170" transform="rotate(-10 206 292)"/>
+                        <use href="#peony" x="264" y="205" width="181" height="170" transform="rotate(8 354 290)"/>
+                        <use href="#rose" x="191" y="209" width="123" height="123" transform="rotate(-6 252 270)"/>
+                        <use href="#rose" x="291" y="199" width="118" height="118" transform="rotate(9 350 258)"/>
+                    </g>
+
+                    <g class="bouquet-wrap">
+                        <path d="M216 437c35 13 95 13 129-2l-18 84c-25 16-67 16-94 0l-17-82Z" fill="url(#ribbon-gradient)" stroke="#ffd7e2" stroke-width="2"/>
+                        <path d="M229 447c29 13 72 14 104 1M236 510c28 13 61 14 89 1" fill="none" stroke="#fff0f2" stroke-opacity=".7" stroke-width="3"/>
+                        <path d="M264 453c-34-42-74-37-74-10 0 22 39 29 75 28-25 11-43 33-29 46 18 16 44-14 53-45 8 35 33 59 51 41 14-14-6-38-31-48 35 1 69-9 66-31-4-25-43-26-77 18Z" fill="url(#ribbon-gradient)" stroke="#ffe0e8" stroke-width="2.2"/>
+                        <path d="M262 465c-19-20-43-24-54-16M350 459c19-20 39-23 50-15M260 479c-9 20-15 38-9 49M320 480c11 19 17 37 12 49" fill="none" stroke="#fff0f3" stroke-opacity=".75" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M269 456c10-8 26-9 37 0 9 8 6 21-5 27-12 7-28 3-34-7-5-7-3-14 2-20Z" fill="#f7bfd0" stroke="#fff0f3" stroke-width="2"/>
+                        <path d="M277 462c5-4 13-5 18-1" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                    <g class="bouquet-sparkles" fill="#fff1d2" filter="url(#flower-glow)">
+                        <path d="M75 186v12m-6-6h12M468 191v11m-5.5-5.5h11M411 77v9m-4.5-4.5h9M165 92v8m-4-4h8"/>
+                        <circle cx="67" cy="228" r="2.2"/><circle cx="474" cy="246" r="2"/><circle cx="250" cy="78" r="2"/>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <footer class="love-note">
+            <p class="subtitle">For Marikris Fuentes <span aria-hidden="true">♡</span></p>
+            <button class="wish-button" id="wish-button" type="button">
+                <span>Make a Wish</span><span class="button-sparkle" aria-hidden="true">✨</span>
+            </button>
+            <p class="wish-message" id="wish-message" role="status" aria-live="polite"></p>
+        </footer>
+    </main>
+
+    <div class="music-player" id="music-player">
+        <button class="music-toggle" id="music-toggle" type="button" aria-label="Play romantic background music" aria-pressed="false">
+            <svg class="music-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M12 24V8l14-3v16M12 12l14-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <ellipse cx="8" cy="24" rx="4" ry="3" fill="currentColor"/>
+                <ellipse cx="22" cy="21" rx="4" ry="3" fill="currentColor"/>
+            </svg>
+            <span class="music-label">Our song</span>
+        </button>
+        <label class="volume-control" for="music-volume">
+            <span aria-hidden="true">♪</span>
+            <input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.3" aria-label="Music volume">
+        </label>
+        <p class="music-status" id="music-status" role="status" aria-live="polite"></p>
+    </div>
+    <audio id="background-music" loop preload="none">
+        <source src="assets/Lesson_4_Romantic.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="page-transition" id="page-transition" aria-hidden="true">
+        <span class="transition-heart">♡</span>
+        <span class="transition-caption">A little more magic awaits…</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160b1c">
+    <meta name="description" content="A heartfelt letter and a little romantic surprise, made especially for Marikris Fuentes.">
+    <title>A Special Surprise For You — Marikris Fuentes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="surprise-page">
+    <div class="dreamscape" aria-hidden="true">
+        <div class="aurora"></div>
+        <div class="light-rays"></div>
+        <div class="horizon-glow"></div>
+        <div class="bokeh bokeh-one"></div>
+        <div class="bokeh bokeh-two"></div>
+        <div class="bokeh bokeh-three"></div>
+        <div class="bokeh bokeh-four"></div>
+        <div class="starfield"></div>
+        <div class="floating-petals" id="floating-petals"></div>
+        <div class="floating-hearts" id="floating-hearts"></div>
+    </div>
+    <canvas id="letter-sparkles" aria-hidden="true"></canvas>
+
+    <main class="surprise-experience">
+        <a class="back-link" id="back-link" href="index.html">
+            <span aria-hidden="true">←</span> Back to Bouquet
+        </a>
+
+        <header class="surprise-heading">
+            <p class="eyebrow"><span></span>A little something from my heart<span></span></p>
+            <h1>A Special Surprise <em>For You ♡</em></h1>
+            <div class="title-ornament" aria-hidden="true"><span></span>✧<span></span></div>
+            <p class="surprise-dedication">Made with love, just for Marikris</p>
+        </header>
+
+        <section class="letter-ritual" aria-label="A romantic letter for Marikris">
+            <div class="envelope" id="envelope" aria-label="A sealed pink letter">
+                <div class="envelope-back"></div>
+                <div class="envelope-letter-preview"><span>With love,</span><span>Marikris ♡</span></div>
+                <div class="envelope-pocket"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal" aria-hidden="true">♡</div>
+                <span class="envelope-glint" aria-hidden="true">✧</span>
+            </div>
+
+            <button class="open-letter-button" id="open-letter-button" type="button" aria-controls="letter-card" aria-expanded="false">
+                <span class="open-letter-icon" aria-hidden="true">✉</span>
+                <span>Open Your Letter</span>
+                <span class="button-sparkle" aria-hidden="true">✧</span>
+            </button>
+            <p class="letter-hint" id="letter-hint">A few words, saved just for you</p>
+
+            <article class="letter-card" id="letter-card" aria-hidden="true">
+                <div class="letter-card-inner">
+                    <span class="letter-card-ornament" aria-hidden="true">✧ &nbsp; ♡ &nbsp; ✧</span>
+                    <p class="letter-salutation" id="letter-salutation"></p>
+                    <div class="typed-letter" id="typed-letter"></div>
+                    <p class="letter-signoff" id="letter-signoff"></p>
+                </div>
+            </article>
+        </section>
+
+        <footer class="surprise-footer">
+            <span aria-hidden="true">✦</span> Always remember how special you are <span aria-hidden="true">✦</span>
+        </footer>
+    </main>
+
+    <div class="music-player" id="music-player">
+        <button class="music-toggle" id="music-toggle" type="button" aria-label="Play romantic background music" aria-pressed="false">
+            <svg class="music-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M12 24V8l14-3v16M12 12l14-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <ellipse cx="8" cy="24" rx="4" ry="3" fill="currentColor"/>
+                <ellipse cx="22" cy="21" rx="4" ry="3" fill="currentColor"/>
+            </svg>
+            <span class="music-label">Our song</span>
+        </button>
+        <label class="volume-control" for="music-volume">
+            <span aria-hidden="true">♪</span>
+            <input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.3" aria-label="Music volume">
+        </label>
+        <p class="music-status" id="music-status" role="status" aria-live="polite"></p>
+    </div>
+    <audio id="background-music" loop preload="none">
+        <source src="assets/Lesson_4_Romantic.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="page-transition" id="page-transition" aria-hidden="true">
+        <span class="transition-heart">♡</span>
+        <span class="transition-caption">A little more magic awaits…</span>
+    </div>
+    <script src="surprise.js"></script>
+</body>
+</html>
