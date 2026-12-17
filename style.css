@@ -957,12 +957,14 @@ h1 em {
 
 .dedication-name {
     margin: 4px 0 0;
-    color: #f7dcae;
-    font-family: var(--script);
-    font-size: clamp(32px, 5vw, 46px);
+    color: #f5d6e5;
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
     line-height: 1;
-    letter-spacing: .045em;
-    text-shadow: 0 0 14px rgba(255, 176, 202, .62), 0 0 32px rgba(245, 204, 148, .28);
+    letter-spacing: 2px;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(255, 176, 202, .38), 0 0 20px rgba(255, 143, 190, .18);
     animation: name-arrive 1.5s cubic-bezier(.2, .7, .2, 1) .48s both, name-shimmer 5s ease-in-out 2s infinite alternate;
 }
 
@@ -1183,8 +1185,8 @@ h1 em {
 }
 
 @keyframes name-shimmer {
-    from { text-shadow: 0 0 12px rgba(255, 176, 202, .4), 0 0 25px rgba(245, 204, 148, .16); }
-    to { text-shadow: 0 0 19px rgba(255, 176, 202, .75), 0 0 36px rgba(245, 204, 148, .38); }
+    from { text-shadow: 0 0 8px rgba(255, 176, 202, .3), 0 0 16px rgba(255, 143, 190, .12); }
+    to { text-shadow: 0 0 13px rgba(255, 176, 202, .5), 0 0 24px rgba(255, 143, 190, .24); }
 }
 
 @keyframes music-pulse {
@@ -1206,7 +1208,6 @@ h1 em {
 
     .dedication-name {
         margin-top: 1px;
-        font-size: clamp(31px, 9vw, 39px);
     }
 
     .bouquet {
@@ -1237,9 +1238,6 @@ h1 em {
         width: min(80vw, 405px, 55vh);
     }
 
-    .dedication-name {
-        font-size: clamp(28px, 6vh, 39px);
-    }
 }
 
 @media (max-height: 560px) and (min-width: 601px) {
@@ -1250,10 +1248,6 @@ h1 em {
     .bouquet {
         --bouquet-scale: .95;
         width: min(38vw, 350px, 72vh);
-    }
-
-    .dedication-name {
-        font-size: 32px;
     }
 
     .music-player {
@@ -1289,8 +1283,6 @@ h1 em {
 
     .dedication-name {
         margin-top: 0;
-        font-size: 23px;
-        letter-spacing: .02em;
         white-space: nowrap;
     }
 }
